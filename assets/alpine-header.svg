@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Nicolas / MarlBurroW</title>
+  <desc id="desc">Tech Lead. AI agents, self-hosting and side projects. An alpine skyline in midnight blue and mint.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#101e2c"/><stop offset="1" stop-color="#08111c"/></linearGradient>
+    <linearGradient id="ridge" x2="0" y2="1"><stop stop-color="#72e0c3" stop-opacity=".2"/><stop offset="1" stop-color="#72e0c3" stop-opacity=".02"/></linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="url(#sky)"/>
+  <g fill="#a2b9c9" opacity=".45"><circle cx="780" cy="52" r="1.5"/><circle cx="1050" cy="60" r="1"/><circle cx="1130" cy="125" r="1.5"/><circle cx="920" cy="32" r="1"/><circle cx="690" cy="103" r="1"/></g>
+  <circle cx="1030" cy="100" r="31" fill="#d5eee7" opacity=".9"/>
+  <path d="M600 360 760 170 818 228 940 77 1034 209 1084 155 1200 288V360Z" fill="#172e3b"/>
+  <path d="m900 127 40-50 38 53-30-14-14 16-11-18Z" fill="#92b9bb"/>
+  <path d="M570 360 730 247 795 295 900 184 987 278 1070 219 1200 328V360Z" fill="url(#ridge)"/>
+  <path d="m570 360 160-113 65 48 105-111 87 94 83-59 130 109" fill="none" stroke="#72e0c3" stroke-opacity=".55" stroke-width="1.5"/>
+  <g font-family="Verdana, sans-serif">
+    <text x="56" y="66" fill="#82dec6" font-size="13" letter-spacing="3">MARLBURROW / GRENOBLE, FR</text>
+    <text x="52" y="154" fill="#f2f6fa" font-size="68" font-weight="700">Hey, I'm Nicolas.</text>
+    <text x="56" y="205" fill="#b5c6d6" font-size="23">I build things. Then I self-host them.</text>
+    <rect x="56" y="263" width="28" height="2" fill="#82dec6"/>
+    <text x="99" y="269" fill="#b5c6d6" font-size="13" letter-spacing="1">TECH LEAD · AI AGENTS · SIDE PROJECTS</text>
+  </g>
+</svg>

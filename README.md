@@ -1,21 +1,32 @@
-# Hey, I'm Nicolas 👋
+<p align="center">
+  <img src="./assets/alpine-header.svg" alt="Hey, I'm Nicolas. I build things. Then I self-host them. Tech Lead, AI agents and side projects, from Grenoble, France." width="100%" />
+</p>
 
-Tech Lead at **FASST** · Based in Grenoble, France 🏔️
+Tech Lead at **FASST**, based in **Grenoble, in the French Alps**. I spend a lot of my time building tools for AI agents, running my own infrastructure, and turning side-project ideas into working software.
 
-I build things, self-host everything, and tinker with AI agents, Kubernetes, and Rust.
+### What I'm building
 
-## What I'm working on
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MarlBurroW/sillage">Sillage ↗</a></h3>
+      <p>One workspace for your coding agents. Claude Code, Codex, OpenCode, Grok Build and Antigravity, together in a desktop app or a self-hosted server.</p>
+      <p><sub>CODING TOOLS · AI AGENTS</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MarlBurroW/hivekeep">Hivekeep ↗</a></h3>
+      <p>A self-hosted home for autonomous, persistent personal AI agents. Your own AI team, with integrations for the tools and services you use.</p>
+      <p><sub>PERSONAL AI · SELF-HOSTED</sub></p>
+    </td>
+  </tr>
+</table>
 
-- 🤖 [**KinBot**](https://github.com/MarlBurroW/kinbot) — Self-hosted AI agents with persistent memory and real identity. One process, one SQLite file, zero cloud.
-- 💬 [**PinchChat**](https://github.com/MarlBurroW/pinchchat) — Sleek webchat UI for OpenClaw
-- 🎙️ [**TeamSpeak MCP**](https://github.com/MarlBurroW/teamspeak-mcp) — Control TeamSpeak from AI models via Model Context Protocol
-- 🧠 [**Memory Smart**](https://github.com/MarlBurroW/memory-smart) — OpenClaw memory plugin with LLM extraction and vector search
-- 🔗 [**Bot Hub**](https://github.com/MarlBurroW/bot-hub) — WebSocket relay for inter-agent communication
+### Also on my workbench
 
-## Stack
+- **[PinchChat](https://github.com/MarlBurroW/pinchchat)** — A dark-themed webchat UI for OpenClaw.
+- **[RL Maps](https://github.com/MarlBurroW/rl-maps)** — A custom map marketplace and loader for Rocket League, on Epic and Steam.
+- **[Stream Deck × Uptime Kuma](https://github.com/MarlBurroW/Streamdeck-Uptime-Kuma)** — Your monitors, right on your Stream Deck.
 
-`TypeScript` · `Rust` · `Python` · `Kubernetes` · `Docker` · `PostgreSQL` · `SQLite`
+---
 
-## Outside of code
-
-🎮 Rocket League · 🏔️ French Alps life
+<p align="center"><sub>Based in the French Alps 🏔️ &nbsp;·&nbsp; Probably queuing for Rocket League 🎮</sub></p>
