@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/alpine-header.svg" alt="Hey, I'm Nicolas. I build things. Then I self-host them. Tech Lead, AI agents and side projects, from Grenoble, France." width="100%" />
+  <img src="./assets/alpine-workshop.png" alt="Pixel-art coding workshop overlooking the French Alps at dawn." width="100%" />
 </p>
 
 Tech Lead at **FASST**, based in **Grenoble, in the French Alps**. I spend a lot of my time building tools for AI agents, running my own infrastructure, and turning side-project ideas into working software.
